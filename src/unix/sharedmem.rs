@@ -185,7 +185,7 @@ lazy_static! {
     };
 }
 
-#[link = "c"]
+#[link(name ="c")]
 extern "C" {
     fn getpagesize() -> c_int;
 }
